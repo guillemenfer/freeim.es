@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-11-29T16:29:38.819688+00:00",
+  "generated_at": "2026-11-29T22:52:37.336634+00:00",
   "bets": [
+    {
+      "home": "Tromsø",
+      "away": "Start",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T16:00:00+00:00",
+      "market": "btts",
+      "selection_label": "Ambos marcan: Sí",
+      "odd": 1.62,
+      "model_prob": 0.7378,
+      "implied_prob": 0.5586,
+      "edge": 0.1793,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 2.24,
+        "away_xg": 1.74
+      }
+    },
+    {
+      "home": "KFUM Oslo",
+      "away": "Fredrikstad",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T16:00:00+00:00",
+      "market": "goals",
+      "selection_label": "Más de 2.5 goles",
+      "odd": 1.57,
+      "model_prob": 0.754,
+      "implied_prob": 0.578,
+      "edge": 0.176,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 2.1,
+        "away_xg": 1.85,
+        "line": 2.5
+      }
+    },
+    {
+      "home": "Tromsø",
+      "away": "Start",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T16:00:00+00:00",
+      "market": "goals",
+      "selection_label": "Más de 2.5 goles",
+      "odd": 1.55,
+      "model_prob": 0.7597,
+      "implied_prob": 0.5867,
+      "edge": 0.173,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 2.24,
+        "away_xg": 1.74,
+        "line": 2.5
+      }
+    },
     {
       "home": "Lillestrom SK",
       "away": "Hamarkameratene",
@@ -9,16 +71,36 @@
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
       "odd": 1.45,
-      "model_prob": 0.7701,
+      "model_prob": 0.7646,
       "implied_prob": 0.6234,
-      "edge": 0.1467,
+      "edge": 0.1412,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.18,
-        "away_xg": 2.03
+        "home_xg": 2.15,
+        "away_xg": 2.01
+      }
+    },
+    {
+      "home": "KFUM Oslo",
+      "away": "Fredrikstad",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T16:00:00+00:00",
+      "market": "btts",
+      "selection_label": "Ambos marcan: Sí",
+      "odd": 1.45,
+      "model_prob": 0.7395,
+      "implied_prob": 0.6234,
+      "edge": 0.1162,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 2.1,
+        "away_xg": 1.85
       }
     }
   ]
