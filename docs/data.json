@@ -1,89 +1,6 @@
 {
-  "generated_at": "2026-11-29T07:16:15.775339+00:00",
+  "generated_at": "2026-11-29T16:29:38.819688+00:00",
   "bets": [
-    {
-      "home": "IF Elfsborg",
-      "away": "GAIS",
-      "league": "Allsvenskan",
-      "start_date": "2026-11-29T14:00:00+00:00",
-      "market": "goals",
-      "selection_label": "Menos de 3.5 goles",
-      "odd": 1.55,
-      "model_prob": 0.729,
-      "implied_prob": 0.5867,
-      "edge": 0.1424,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.38,
-        "away_xg": 1.25,
-        "line": 3.5
-      }
-    },
-    {
-      "home": "IFK Göteborg",
-      "away": "IK Sirius",
-      "league": "Allsvenskan",
-      "start_date": "2026-11-29T14:00:00+00:00",
-      "market": "corners",
-      "selection_label": "Menos de 11.5 córners",
-      "odd": 1.7,
-      "model_prob": 0.6757,
-      "implied_prob": 0.5342,
-      "edge": 0.1415,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "total_corners_xg": 10.18,
-        "line": 11.5
-      }
-    },
-    {
-      "home": "Djurgårdens IF",
-      "away": "BK Häcken",
-      "league": "Allsvenskan",
-      "start_date": "2026-11-29T14:00:00+00:00",
-      "market": "goals",
-      "selection_label": "Menos de 3.5 goles",
-      "odd": 1.55,
-      "model_prob": 0.7144,
-      "implied_prob": 0.5867,
-      "edge": 0.1277,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.22,
-        "away_xg": 1.47,
-        "line": 3.5
-      }
-    },
-    {
-      "home": "Malmö FF",
-      "away": "IF Brommapojkarna",
-      "league": "Allsvenskan",
-      "start_date": "2026-11-29T14:00:00+00:00",
-      "market": "goals",
-      "selection_label": "Menos de 3.5 goles",
-      "odd": 1.57,
-      "model_prob": 0.6946,
-      "implied_prob": 0.578,
-      "edge": 0.1166,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.28,
-        "away_xg": 1.51,
-        "line": 3.5
-      }
-    },
     {
       "home": "Lillestrom SK",
       "away": "Hamarkameratene",
@@ -92,56 +9,16 @@
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
       "odd": 1.45,
-      "model_prob": 0.7255,
+      "model_prob": 0.7701,
       "implied_prob": 0.6234,
-      "edge": 0.1021,
+      "edge": 0.1467,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 1.98,
-        "away_xg": 1.84
-      }
-    },
-    {
-      "home": "Sandefjord Fotball",
-      "away": "Tromsø",
-      "league": "Eliteserien",
-      "start_date": "2026-11-29T16:00:00+00:00",
-      "market": "btts",
-      "selection_label": "Ambos marcan: Sí",
-      "odd": 1.43,
-      "model_prob": 0.7312,
-      "implied_prob": 0.6361,
-      "edge": 0.0951,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 2.19,
-        "away_xg": 1.73
-      }
-    },
-    {
-      "home": "Brann",
-      "away": "Kristiansund BK",
-      "league": "Eliteserien",
-      "start_date": "2026-11-29T16:00:00+00:00",
-      "market": "btts",
-      "selection_label": "Ambos marcan: Sí",
-      "odd": 1.37,
-      "model_prob": 0.7324,
-      "implied_prob": 0.6634,
-      "edge": 0.069,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 2.15,
-        "away_xg": 1.76
+        "home_xg": 2.18,
+        "away_xg": 2.03
       }
     }
   ]
