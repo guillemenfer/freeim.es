@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:07:59.023319+00:00",
+  "generated_at": "2026-12-01T07:14:46.803837+00:00",
   "bets": [
     {
       "home": "Tromsø",
@@ -9,16 +9,16 @@
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
       "odd": 1.62,
-      "model_prob": 0.7378,
+      "model_prob": 0.7334,
       "implied_prob": 0.5586,
-      "edge": 0.1793,
+      "edge": 0.1748,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.24,
-        "away_xg": 1.74
+        "home_xg": 2.23,
+        "away_xg": 1.73
       }
     },
     {
@@ -29,16 +29,16 @@
       "market": "goals",
       "selection_label": "Más de 2.5 goles",
       "odd": 1.57,
-      "model_prob": 0.754,
+      "model_prob": 0.7482,
       "implied_prob": 0.578,
-      "edge": 0.176,
+      "edge": 0.1703,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.1,
-        "away_xg": 1.85,
+        "home_xg": 2.08,
+        "away_xg": 1.83,
         "line": 2.5
       }
     },
@@ -50,37 +50,37 @@
       "market": "goals",
       "selection_label": "Más de 2.5 goles",
       "odd": 1.55,
-      "model_prob": 0.7597,
+      "model_prob": 0.7544,
       "implied_prob": 0.5867,
-      "edge": 0.173,
+      "edge": 0.1677,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.24,
-        "away_xg": 1.74,
+        "home_xg": 2.23,
+        "away_xg": 1.73,
         "line": 2.5
       }
     },
     {
-      "home": "Lillestrom SK",
-      "away": "Hamarkameratene",
+      "home": "Aalesunds FK",
+      "away": "Bodø/Glimt",
       "league": "Eliteserien",
-      "start_date": "2026-11-30T18:00:00+00:00",
+      "start_date": "2026-12-05T15:00:00+00:00",
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
-      "odd": 1.45,
-      "model_prob": 0.7646,
-      "implied_prob": 0.6234,
-      "edge": 0.1412,
+      "odd": 1.43,
+      "model_prob": 0.751,
+      "implied_prob": 0.6361,
+      "edge": 0.1149,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.15,
-        "away_xg": 2.01
+        "home_xg": 1.83,
+        "away_xg": 2.25
       }
     },
     {
@@ -91,16 +91,16 @@
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
       "odd": 1.45,
-      "model_prob": 0.7395,
+      "model_prob": 0.7349,
       "implied_prob": 0.6234,
-      "edge": 0.1162,
+      "edge": 0.1115,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.1,
-        "away_xg": 1.85
+        "home_xg": 2.08,
+        "away_xg": 1.83
       }
     }
   ]
