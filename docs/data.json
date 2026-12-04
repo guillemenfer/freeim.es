@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:51:42.655241+00:00",
+  "generated_at": "2026-12-04T05:52:28.837783+00:00",
   "bets": [
     {
       "home": "Tromsø",
@@ -84,6 +84,27 @@
       }
     },
     {
+      "home": "Hamarkameratene",
+      "away": "Sandefjord Fotball",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T18:15:00+00:00",
+      "market": "goals",
+      "selection_label": "Más de 2.5 goles",
+      "odd": 1.57,
+      "model_prob": 0.6702,
+      "implied_prob": 0.578,
+      "edge": 0.0923,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 1.68,
+        "away_xg": 1.78,
+        "line": 2.5
+      }
+    },
+    {
       "home": "Aalesunds FK",
       "away": "Bodø/Glimt",
       "league": "Eliteserien",
@@ -101,6 +122,26 @@
       "context": {
         "home_xg": 1.83,
         "away_xg": 2.25
+      }
+    },
+    {
+      "home": "Hamarkameratene",
+      "away": "Sandefjord Fotball",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T18:15:00+00:00",
+      "market": "btts",
+      "selection_label": "Ambos marcan: Sí",
+      "odd": 1.45,
+      "model_prob": 0.6754,
+      "implied_prob": 0.6234,
+      "edge": 0.052,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 1.68,
+        "away_xg": 1.78
       }
     }
   ]
