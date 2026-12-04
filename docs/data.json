@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:42:20.986906+00:00",
+  "generated_at": "2026-12-04T22:27:26.465528+00:00",
   "bets": [
     {
       "home": "Tromsø",
@@ -9,37 +9,16 @@
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
       "odd": 1.62,
-      "model_prob": 0.7334,
+      "model_prob": 0.7062,
       "implied_prob": 0.5586,
-      "edge": 0.1748,
+      "edge": 0.1476,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.23,
-        "away_xg": 1.73
-      }
-    },
-    {
-      "home": "KFUM Oslo",
-      "away": "Fredrikstad",
-      "league": "Eliteserien",
-      "start_date": "2026-12-06T16:00:00+00:00",
-      "market": "goals",
-      "selection_label": "Más de 2.5 goles",
-      "odd": 1.57,
-      "model_prob": 0.7482,
-      "implied_prob": 0.578,
-      "edge": 0.1703,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 2.08,
-        "away_xg": 1.83,
-        "line": 2.5
+        "home_xg": 2.12,
+        "away_xg": 1.62
       }
     },
     {
@@ -50,17 +29,79 @@
       "market": "goals",
       "selection_label": "Más de 2.5 goles",
       "odd": 1.55,
-      "model_prob": 0.7544,
+      "model_prob": 0.7213,
       "implied_prob": 0.5867,
-      "edge": 0.1677,
+      "edge": 0.1347,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.23,
-        "away_xg": 1.73,
+        "home_xg": 2.12,
+        "away_xg": 1.62,
         "line": 2.5
+      }
+    },
+    {
+      "home": "KFUM Oslo",
+      "away": "Fredrikstad",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T16:00:00+00:00",
+      "market": "goals",
+      "selection_label": "Más de 2.5 goles",
+      "odd": 1.57,
+      "model_prob": 0.7125,
+      "implied_prob": 0.578,
+      "edge": 0.1346,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 1.97,
+        "away_xg": 1.72,
+        "line": 2.5
+      }
+    },
+    {
+      "home": "Aalesunds FK",
+      "away": "Bodø/Glimt",
+      "league": "Eliteserien",
+      "start_date": "2026-12-05T15:00:00+00:00",
+      "market": "goals",
+      "selection_label": "Menos de 4.5 goles",
+      "odd": 1.7,
+      "model_prob": 0.6573,
+      "implied_prob": 0.5342,
+      "edge": 0.1231,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 1.72,
+        "away_xg": 2.14,
+        "line": 4.5
+      }
+    },
+    {
+      "home": "Aalesunds FK",
+      "away": "Bodø/Glimt",
+      "league": "Eliteserien",
+      "start_date": "2026-12-05T15:00:00+00:00",
+      "market": "btts",
+      "selection_label": "Ambos marcan: Sí",
+      "odd": 1.43,
+      "model_prob": 0.724,
+      "implied_prob": 0.6361,
+      "edge": 0.0879,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 1.72,
+        "away_xg": 2.14
       }
     },
     {
@@ -71,77 +112,16 @@
       "market": "btts",
       "selection_label": "Ambos marcan: Sí",
       "odd": 1.45,
-      "model_prob": 0.7349,
+      "model_prob": 0.7064,
       "implied_prob": 0.6234,
-      "edge": 0.1115,
+      "edge": 0.083,
       "tags": [
         "value",
         "likely"
       ],
       "context": {
-        "home_xg": 2.08,
-        "away_xg": 1.83
-      }
-    },
-    {
-      "home": "Hamarkameratene",
-      "away": "Sandefjord Fotball",
-      "league": "Eliteserien",
-      "start_date": "2026-12-06T18:15:00+00:00",
-      "market": "goals",
-      "selection_label": "Más de 2.5 goles",
-      "odd": 1.57,
-      "model_prob": 0.6702,
-      "implied_prob": 0.578,
-      "edge": 0.0923,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.68,
-        "away_xg": 1.78,
-        "line": 2.5
-      }
-    },
-    {
-      "home": "Aalesunds FK",
-      "away": "Bodø/Glimt",
-      "league": "Eliteserien",
-      "start_date": "2026-12-05T15:00:00+00:00",
-      "market": "btts",
-      "selection_label": "Ambos marcan: Sí",
-      "odd": 1.37,
-      "model_prob": 0.751,
-      "implied_prob": 0.6634,
-      "edge": 0.0876,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.83,
-        "away_xg": 2.25
-      }
-    },
-    {
-      "home": "Hamarkameratene",
-      "away": "Sandefjord Fotball",
-      "league": "Eliteserien",
-      "start_date": "2026-12-06T18:15:00+00:00",
-      "market": "btts",
-      "selection_label": "Ambos marcan: Sí",
-      "odd": 1.45,
-      "model_prob": 0.6754,
-      "implied_prob": 0.6234,
-      "edge": 0.052,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.68,
-        "away_xg": 1.78
+        "home_xg": 1.97,
+        "away_xg": 1.72
       }
     }
   ]
