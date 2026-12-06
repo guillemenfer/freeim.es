@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:43:16.021007+00:00",
+  "generated_at": "2026-12-06T11:45:17.642593+00:00",
   "bets": [
     {
       "home": "Tromsø",
@@ -22,27 +22,6 @@
       }
     },
     {
-      "home": "Tromsø",
-      "away": "Start",
-      "league": "Eliteserien",
-      "start_date": "2026-12-06T16:00:00+00:00",
-      "market": "goals",
-      "selection_label": "Más de 2.5 goles",
-      "odd": 1.55,
-      "model_prob": 0.677,
-      "implied_prob": 0.5867,
-      "edge": 0.0904,
-      "tags": [
-        "value",
-        "likely"
-      ],
-      "context": {
-        "home_xg": 1.99,
-        "away_xg": 1.5,
-        "line": 2.5
-      }
-    },
-    {
       "home": "KFUM Oslo",
       "away": "Fredrikstad",
       "league": "Eliteserien",
@@ -60,6 +39,27 @@
       "context": {
         "home_xg": 1.84,
         "away_xg": 1.59,
+        "line": 2.5
+      }
+    },
+    {
+      "home": "Tromsø",
+      "away": "Start",
+      "league": "Eliteserien",
+      "start_date": "2026-12-06T16:00:00+00:00",
+      "market": "goals",
+      "selection_label": "Más de 2.5 goles",
+      "odd": 1.5,
+      "model_prob": 0.677,
+      "implied_prob": 0.6053,
+      "edge": 0.0718,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 1.99,
+        "away_xg": 1.5,
         "line": 2.5
       }
     }
