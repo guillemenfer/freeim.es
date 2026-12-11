@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:32:14.087626+00:00",
+  "generated_at": "2026-12-11T04:42:55.273669+00:00",
   "bets": [
     {
       "home": "Rosenborg BK",
@@ -19,6 +19,26 @@
       "context": {
         "home_xg": 2.41,
         "away_xg": 1.68
+      }
+    },
+    {
+      "home": "Viking FK",
+      "away": "Hamarkameratene",
+      "league": "Eliteserien",
+      "start_date": "2026-12-13T16:00:00+00:00",
+      "market": "btts",
+      "selection_label": "Ambos marcan: Sí",
+      "odd": 1.53,
+      "model_prob": 0.7907,
+      "implied_prob": 0.5952,
+      "edge": 0.1954,
+      "tags": [
+        "value",
+        "likely"
+      ],
+      "context": {
+        "home_xg": 2.55,
+        "away_xg": 1.95
       }
     },
     {
